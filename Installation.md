@@ -22,7 +22,7 @@ Use the GitHub repo to download the latest version of the source.
 
 # Download the database
 The latest version of the database can be found here. (Always compatible with older versions.)
-http://www.mediafire.com/download/v9boe9vbjuo9vi7/database+3.zip
+http://www.mediafire.com/download/c2pe9u7n4g02iz9/database_4.zip
 If you really want an older version of the database please check back later as there will be a history page.
 
 # Compiling the auth server
