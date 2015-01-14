@@ -1,4 +1,19 @@
 Here is a complete list of updates done to ProjectX V4
+## TODO
+Change direction
+Equipments
+Item usage
+Item drop
+Item pickup
+Player permissions + Commands
+Whisper chat
+Portals
+NPCs (info, spawn, dialogues)
+Shops (item buy+sell)
+Warehouse
+Thread-safe random
+Mobs (info,spawn, movement, targetting)
+Battle (attack handler, physical, magic, range)
 
 ### 01-14-2015
 Added documentation to missing code
