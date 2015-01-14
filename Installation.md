@@ -1,5 +1,16 @@
 There's mainly 5 steps of installation to get ProjectXV4 running.
 
+Resources:
+DMD: http://dlang.org/download.html
+
+Compiling D on Windows: http://dlang.org/dmd-windows.html
+
+Compiling D on Linux: http://dlang.org/dmd-linux.html
+
+Compiling D on FreeBSD: http://dlang.org/dmd-freebsd.html
+
+Compiling D on OSX: http://dlang.org/dmd-osx.html
+
 1. Download the source
 2. Download the database
 3. Compiling the auth server
