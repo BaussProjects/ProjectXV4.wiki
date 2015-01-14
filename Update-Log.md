@@ -20,6 +20,8 @@ Here is a complete list of updates done to ProjectX V4
 * Optimized features such as sockets, threading, scope variables etc.
 * Fixed bugs
 * Added dmaps
+* Added settings file
+* Added a server map to match addresses with names
 
 ### 01-13-2015
 * Added base items
