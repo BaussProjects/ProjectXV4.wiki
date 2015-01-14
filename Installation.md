@@ -34,10 +34,9 @@ To compile the game server pass this to dmd (For other compilers please use this
 http://pastebin.com/54tWARij (Exclude the Project Lines: x)
 
 # Running the server
-First of all make sure the IP matches (Open main.d in the auth folder and main.d in the game folder.)
-The IP can be edited in the run() function call. Do not edit the port unless you know what you're doing as it uses the standard ports for Conquer Online.
+First of all make sure the IP matches. Go to your database both in auth & game and open settings.ini edit the IP to match your IP address. Do not change the port unless you know what you're doing. Now in your auth database open servers.ini Each entry represents one of the servers displayed at the login screen. The syntax is SERVER_NAME=IP:PORT The IP and PORT values has to match an existing game server running on that address. The SERVER_NAME has to match an actual Conquer server.
 
-Once the IP has been edited recompile the server.
+Once the IP has been edited recompile the server and run ProjectX_Auth.exe and ProjectX_Game.exe
 
 ## Congratulations, ProjectX V4 is now running and playable.
 
