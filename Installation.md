@@ -27,7 +27,7 @@ If you really want an older version of the database please check back later as t
 
 # Compiling the auth server
 To compile the auth server pass this to dmd (For other compilers please use this as a reference.)
-http://pastebin.com/Tq4S4NpJ (Exclude the Project Lines: x)
+http://pastebin.com/cUSxuVzL (Exclude the Project Lines: x)
 
 # Compiling the game server
 To compile the game server pass this to dmd (For other compilers please use this as a reference.)
