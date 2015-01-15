@@ -22,16 +22,16 @@ Use the GitHub repo to download the latest version of the source.
 
 # Download the database
 The latest version of the database can be found here. (Always compatible with older versions.)
-http://www.mediafire.com/download/c2pe9u7n4g02iz9/database_4.zip
+http://www.mediafire.com/download/y88s5g42x05b6xs/database_5.zip
 If you really want an older version of the database please check back later as there will be a history page.
 
 # Compiling the auth server
 To compile the auth server pass this to dmd (For other compilers please use this as a reference.)
-http://pastebin.com/cUSxuVzL (Exclude the Project Lines: x)
+http://pastebin.com/LtYH7vVp (Exclude the Project Lines: x)
 
 # Compiling the game server
 To compile the game server pass this to dmd (For other compilers please use this as a reference.)
-http://pastebin.com/54tWARij (Exclude the Project Lines: x)
+http://pastebin.com/CzmsEWv0 (Exclude the Project Lines: x)
 
 # Running the server
 First of all make sure the IP matches. Go to your database both in auth & game and open settings.ini edit the IP to match your IP address. Do not change the port unless you know what you're doing. Now in your auth database open servers.ini Each entry represents one of the servers displayed at the login screen. The syntax is SERVER_NAME=IP:PORT The IP and PORT values has to match an existing game server running on that address. The SERVER_NAME has to match an actual Conquer server.
@@ -43,3 +43,5 @@ Once the IP has been edited recompile the server and run ProjectX_Auth.exe and P
 Note: It's not necessary to compile both the auth and game server if only one of them has been modified.
 
 If the auth folder has been modified, compile the auth server only, if the game folder or dinymaps folder has been modified compile the game server only. However if the shared folder has been modified, compile both.
+
+Note: To compile the test folder pass this to dmd http://pastebin.com/MZiWvWww
