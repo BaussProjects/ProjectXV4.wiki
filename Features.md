@@ -24,3 +24,5 @@ Every feature is tested to the bottom before a new feature is added
 * Basic Map/Screen System
 * Base Items + Inventory
 * DMaps
+* Equipments
+* Base stats & HP calculations
