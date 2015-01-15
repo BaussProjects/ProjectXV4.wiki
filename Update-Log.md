@@ -1,8 +1,5 @@
 Here is a complete list of updates done to ProjectX V4
 ## TODO
-* Change direction
-* Equipments
-* Item usage
 * Item drop
 * Item pickup
 * Player permissions + Commands
@@ -14,6 +11,15 @@ Here is a complete list of updates done to ProjectX V4
 * Thread-safe random
 * Mobs (info,spawn, movement, targetting)
 * Battle (attack handler, physical, magic, range)
+
+### 01-15-2015
+* Change direction + action
+* Restructured the source (src, examples and test folders has been added)
+* Equipments added
+* Item usage handling added
+* Basic stats and hp calculations added
+* Fixed bugs and optimized codes
+* Added a task system which executes a task afer a specific amount of time on the task thread.
 
 ### 01-14-2015
 * Added documentation to missing code
