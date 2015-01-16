@@ -12,3 +12,6 @@ http://pastebin.com/V8ZRVa4J
 
 easy.d (Compile this with dmd using "dmd easy.d -m32 -ofeasyd.exe")
 http://pastebin.com/3PS93W2x
+
+Report examples:
+http://pastebin.com/bNU0sx4a
