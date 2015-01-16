@@ -27,11 +27,11 @@ If you really want an older version of the database please check back later as t
 
 # Compiling the auth server
 To compile the auth server pass this to dmd (For other compilers please use this as a reference.)
-http://pastebin.com/LtYH7vVp (Exclude the Project Lines: x)
+http://pastebin.com/pQLQc7hw
 
 # Compiling the game server
 To compile the game server pass this to dmd (For other compilers please use this as a reference.)
-http://pastebin.com/CzmsEWv0 (Exclude the Project Lines: x)
+http://pastebin.com/yfM5hqS3
 
 # Running the server
 First of all make sure the IP matches. Go to your database both in auth & game and open settings.ini edit the IP to match your IP address. Do not change the port unless you know what you're doing. Now in your auth database open servers.ini Each entry represents one of the servers displayed at the login screen. The syntax is SERVER_NAME=IP:PORT The IP and PORT values has to match an existing game server running on that address. The SERVER_NAME has to match an actual Conquer server.
