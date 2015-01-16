@@ -18,7 +18,7 @@ Compiling D on OSX: http://dlang.org/dmd-osx.html
 5. Running the server
 
 # Downloading the source
-Use the GitHub repo to download the latest version of the source.
+Use the GitHub repo to download the latest version of the source. The "dsrc" folder is the compatible source with dmd. The "src" folder is the compatible source with easyd. Please view the wikipage for easyd and how to compile the source using that. easyd implements some features that helps debugging at runtime without a debugger, like reporting certain areas that has been executed or not, variable values etc.
 
 # Download the database
 The latest version of the database can be found here. (Always compatible with older versions.)
