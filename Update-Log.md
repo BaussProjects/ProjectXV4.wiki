@@ -1,6 +1,7 @@
 Here is a complete list of updates done to ProjectX V4
 ## TODO
-* Item drop
+* Heavy optimizations ...
+* Fix Item drop
 * Item pickup
 * Player permissions + Commands
 * Whisper chat
@@ -11,6 +12,12 @@ Here is a complete list of updates done to ProjectX V4
 * Thread-safe random
 * Mobs (info,spawn, movement, targetting)
 * Battle (attack handler, physical, magic, range)
+* Component programming using ranges and parallelism.
+
+### 01-16-2015
+* Started to implement item drop (Unfinished...)
+* Wrote a new "compiler" for more information view Installation and/or easyd here in the wiki
+* Restructured the source to be compatible with dmd and easyd.
 
 ### 01-15-2015
 * Change direction + action
