@@ -1,7 +1,6 @@
 Here is a complete list of updates done to ProjectX V4
 ## TODO
 * Documentation
-* Save/load for equipments
 * Item pickup
 * Player permissions + Commands
 * Whisper chat
@@ -21,6 +20,7 @@ Here is a complete list of updates done to ProjectX V4
 * Fixed item drops
 * Fixed the screen system
 * Optimized some systems
+* Finished equipments
 
 ### 01-16-2015
 * Started to implement item drop (Unfinished...)
