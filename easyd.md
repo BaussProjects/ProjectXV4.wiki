@@ -11,7 +11,10 @@ gamesettings.ini
 http://pastebin.com/V8ZRVa4J
 
 easy.d (Compile this with dmd using "dmd easy.d -m32 -ofeasyd.exe")
-http://pastebin.com/3PS93W2x
+http://pastebin.com/90jLciEB
 
 Report examples:
 http://pastebin.com/bNU0sx4a
+
+Abstract switch examples:
+https://github.com/BaussProjects/ProjectXV4/blob/master/src/game/packets/packethandler.d
