@@ -1,7 +1,7 @@
 Here is a complete list of updates done to ProjectX V4
 ## TODO
-* Heavy optimizations ...
-* Fix Item drop
+* Documentation
+* Save/load for equipments
 * Item pickup
 * Player permissions + Commands
 * Whisper chat
@@ -12,7 +12,15 @@ Here is a complete list of updates done to ProjectX V4
 * Thread-safe random
 * Mobs (info,spawn, movement, targetting)
 * Battle (attack handler, physical, magic, range)
-* Component programming using ranges and parallelism.
+
+### 01-17-2015
+* Implement parallele programming
+* Implemented usage of filter
+* Removed unecessary synchronized scopes
+* Rewrote threading.task.d
+* Fixed item drops
+* Fixed the screen system
+* Optimized some systems
 
 ### 01-16-2015
 * Started to implement item drop (Unfinished...)
