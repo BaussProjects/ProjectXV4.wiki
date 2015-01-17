@@ -22,7 +22,7 @@ Use the GitHub repo to download the latest version of the source. The "dsrc" fol
 
 # Download the database
 The latest version of the database can be found here. (Always compatible with older versions.)
-http://www.mediafire.com/download/y88s5g42x05b6xs/database_5.zip
+http://www.mediafire.com/download/6p2l0uufuk737j7/database+6.zip
 If you really want an older version of the database please check back later as there will be a history page.
 
 # Compiling the auth server
