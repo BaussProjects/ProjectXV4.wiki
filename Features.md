@@ -15,14 +15,16 @@ Every feature is tested to the bottom before a new feature is added
 * Easy compilable with no 3rd party libs etc.
 * Completely open-source and editable in every aspect
 * Programmed in D thus producing native code and able to run on pretty much any system with high performance and speed
+* Parallel programming used when suited
 
 # Conquer Features
 * Login
 * Character Creation
 * Chat (System, Commands, Talk)
 * Movement (Walk, Jump)
-* Basic Map/Screen System
+* Basic Map/Screen System + Spawning
 * Base Items + Inventory
 * DMaps
-* Equipments
+* Equipments (No save/load yet.)
 * Base stats & HP calculations
+* Item drops
