@@ -14,7 +14,7 @@ Here is a complete list of updates done to ProjectX V4
 ### Bugs known
 * N/A
 
-### 01-19-2015 (Not yet pushed to the git)
+### 01-19-2015
 * Fixed item drops yet again (There was a bug with the remove time etc.)
 * Fixed the screen system again (clearSpawn() was bugged)
 * Added basic whisper implementation
