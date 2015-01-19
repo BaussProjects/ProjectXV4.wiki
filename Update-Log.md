@@ -22,7 +22,7 @@ Here is a complete list of updates done to ProjectX V4
 * Fixed the createSpawn() for players to display items
 * Fixed minor bugs
 * Fixed multi login
-* Added player commands
+* Added player permissions
 
 ### 01-17-2015
 * Implement parallele programming
