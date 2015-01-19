@@ -1,7 +1,5 @@
 Here is a complete list of updates done to ProjectX V4
 ## TODO
-* Whisper chat
-* Portals
 * NPCs (info, spawn, dialogues)
 * Shops (item buy+sell)
 * Warehouse
@@ -24,6 +22,7 @@ Here is a complete list of updates done to ProjectX V4
 * Fixed multi login
 * Added player permissions
 * Implemented more parallele & "LINQ" programming.
+* Added Portals
 
 ### 01-17-2015
 * Implement parallele programming
