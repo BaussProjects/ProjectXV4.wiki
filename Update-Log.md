@@ -1,5 +1,6 @@
 Here is a complete list of updates done to ProjectX V4
 ## TODO
+* Documentation
 * NPCs (info, spawn, dialogues)
 * Shops (item buy+sell)
 * Warehouse
