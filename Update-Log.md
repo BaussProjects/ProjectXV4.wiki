@@ -1,7 +1,5 @@
 Here is a complete list of updates done to ProjectX V4
 ## TODO
-* Documentation
-* Item pickup
 * Player permissions + Commands
 * Whisper chat
 * Portals
@@ -11,6 +9,19 @@ Here is a complete list of updates done to ProjectX V4
 * Thread-safe random
 * Mobs (info,spawn, movement, targetting)
 * Battle (attack handler, physical, magic, range)
+* Guilds
+* Time checks
+
+### Bugs known
+* N/A
+
+### 01-19-2015 (Not yet pushed to the git)
+* Fixed item drops yet again (There was a bug with the remove time etc.)
+* Fixed the screen system again (clearSpawn() was bugged)
+* Added basic whisper implementation
+* Fixed the createSpawn() for players to display items
+* Fixed minor bugs
+* Fixed multi login
 
 ### 01-17-2015
 * Implement parallele programming
