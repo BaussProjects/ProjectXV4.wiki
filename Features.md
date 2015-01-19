@@ -24,7 +24,7 @@ Every feature is tested to the bottom before a new feature is added
 * Movement (Walk, Jump)
 * Basic Map/Screen System + Spawning
 * Base Items + Inventory
-* DMaps
+* DMaps (Loads dynamically as you enter a map, this is to avoid a slow initializing time of the server.)
 * Equipments (No save/load yet.)
 * Base stats & HP calculations
 * Item drops
