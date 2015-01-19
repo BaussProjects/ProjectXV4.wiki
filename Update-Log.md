@@ -23,6 +23,7 @@ Here is a complete list of updates done to ProjectX V4
 * Fixed minor bugs
 * Fixed multi login
 * Added player permissions
+* Implemented more parallele & "LINQ" programming.
 
 ### 01-17-2015
 * Implement parallele programming
